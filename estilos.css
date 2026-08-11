@@ -1,0 +1,117 @@
+/* reset */
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* dimensões */
+    width: 100vw;
+    height: 100vh;
+    /* estilização */
+    background-color: #241357;
+    padding: 15px;
+    border: 10px;
+    display: flex;
+    justify-content: center;
+    /* tipografia */
+    color: #fafafa;
+}
+
+main {
+    /* dimensões */
+    width: 500px;
+    /* estilização */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;        
+}
+
+header h1 {
+    /* tipografia */
+    color: #FCBA58;
+    text-align: center;
+    /* estilização */
+    margin-bottom: 10px;
+    padding: 5px;
+    border-bottom: 2.5px solid;
+}
+
+form {
+    /* dimensões */
+    width: 250px;
+    /* estilização */
+    background-color: #4E3A8A;
+    display: flex;
+    flex-direction: column; 
+    gap: 10px;
+    padding: 15px;
+    border: 10px;
+    border-radius: 8px;
+    /* tipografia */
+    text-align: center;
+}
+
+form label {
+    /* dimensões */
+    width: 80%;
+    /* estilização */
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* tipografia */
+    font-weight: bold;
+}
+
+form input {
+    /* dimensões */
+    width: 60%;
+    /* estilização */
+    padding: 4px;
+    border: 5px;
+    border-radius: 3px;
+    align-self: center;
+    /* tipografia */
+    text-align: center;
+    color: #0F0F0F;
+}
+
+form button {
+    /* dimensões */
+    width: 40%;
+    /* estilização */
+    background-color: #FCBA58;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: none;
+    border-radius: 3px;
+    align-self: center;
+    cursor: pointer;
+    /* tipografia */
+    color: #241357;
+    font-weight: bold;
+}
+
+form button:hover {
+    /* estilização */
+    background-color: #fafafa;
+}
+
+p {
+    /* dimensões */
+    width: 70%;
+    /* estilização */
+    background-color: #fafafa;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    align-self: center;
+    padding: 3px;
+    border-radius: 3px;
+    /* tipografia */
+    color: #0F0F0F;   
+}
